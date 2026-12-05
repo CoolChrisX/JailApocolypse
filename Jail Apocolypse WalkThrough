@@ -1,0 +1,65 @@
+Commands:
+Type "go" to move in a direction particular direction. In the "commands" bar you enter "go" (north, south, east, west).
+Type "save" to save your current progress in the game.
+Type "load" to load the saved progress you made in the game.
+Type "exit" to leave the game or could simply click the x at the top of the window pane.
+Type "take" to take an item from the current room you're in.
+Type "i" to display the items you have in your inventory.
+Type "open" to open specific objects or items in the current room.
+Type "close"to close specific objects or items in the current room.
+Type "read" to able to read specfic details within a item in your inventory.
+Type "use" to use specific items in your inventory.
+Type "attack" to be able to fight hurt npcs in the current room.
+Type "give" to give an items from your inventory.
+Type "scan" to reveal the items in the current room.
+
+Background:
+Your a prisoner in the game and your currently locked in your cell. There is an alien invasion going on in the world your in
+and the goal for you is to break from your cell, collect items and escape from the facility. Utlimately the game encompasses like 
+jail alien apocalyptic invasion and you need to escape. As you travel the game you infact make a big cirle.
+
+
+NPC Info
+NPCs in this game are dangerous. The npcs in the facility that can potentially harm you. The npcs can fight back and can possible kill you. How dangerous the
+NPCs are located in their names. If Level "I" than its danger or threat level is a "I". "II" level npcs are more dangerous than level
+"I", having more health and doing more damage.
+
+Room info
+Each room contains items that can help you in the game. 
+
+Item info
+Security cards are keys to rooms. There are weapons like a laser rifle to fight the npcs. You do need to get through all the rooms to the exit of the facility.
+You would need to rely on your items to escape the prison alive.  When it comes to taking and using items, enter the name of the item as it appears in 
+the current room or your inventory. Otherwise, you won't be able to use the item. 
+
+Combat info
+You cannot engage in combat unless you have a "Laser Rifle" or a "Pipe", the same item you start off in "Your Cell" with. When you do
+engage in combat, a minature window will appear and you would have to click the button repeatedly to eliminate the npcs in front of
+you. Keep in mind that the npcs can attack you too. 
+
+Rooms:
+YourCell
+Cafeteria
+Yard
+Block D
+Block C
+Security Room
+Exit
+
+Items:
+Pipe
+Laser RIfle
+Rifle Ammo
+Lock pick
+SecurityCard C
+SecurityCard D
+SecurityCard A
+SecurityCard E
+Folder_I
+Document_I
+
+NPCs:
+Crafty_Prisoner
+Danger_I_Prisoner
+Danger_II_Prisoner
+

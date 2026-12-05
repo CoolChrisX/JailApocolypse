@@ -1,0 +1,43 @@
+Your Cell
+This is the starting area you begin in. You have been locked in this space for 
+15 years. Your cell is rather dim, cold, and repugnant. You notice the sink in 
+your cell seems to be broken, that could be useful. 
+#
+Cafeteria
+You made your escape using the broken water pipe from your cell and made your through to the cafeteria.
+the broke door of the cafeteria. This is a common space for prisoners to be eating and drinking during the 
+day at designated times. This is also the space that has been breached by an unknown entity, infiltrating 
+the facility. Its seems to be many casualties, dead bodies of prisoners, guards and even the unknown entities. 
+Make sure to scan the area for items that could be useful. Be advised you need certain security card clearances
+to able to exit to different rooms. There's the ultimate security card that allows you to enter and exit the 
+entire prison facility labeled, "Security Card A". You can approach west to "Block C", north to go to the "Yard" 
+or south, back to "Your Cell".
+#
+Yard
+This space is the only space where prisoners are able to be outside, exercise and socialize. This is 
+also the area where unknown entity broken through the wall and breached the facility. There's are a lot these unidentified soldiers 
+in there what seems to be aerial craft. You have to be stealthy to get by. Make sure to scan the area for
+any items or resources you can use. If you'd like you can approach west to "Block C" or return south to the "Cafeteria".
+#
+Block C
+This is a space where prisoners with 5 year sentence and above are kept. Be advised, the prisoners in this 
+block are armed with the unidentified entities's rifles and can inflict lethal harm. You might have to fight to get 
+through the number of prisoners. Proceed with caution. At the end of the Block is, "Block D". If you'd like you 
+can return east to the "Yard".
+#
+Block D
+This is a space where prisoners with sentence 5 years and below are kept. These prisoners are rather deceptive,
+and cunning. Be careful not to engage or contact with these prisoners, could harm you greatly. Prisoners
+in Block C looking to steal items from your inventory tread carefully. If you'd like you can approach south to the 
+"Security Room", east to the "Cafeteria" or return north to "Block C". 
+#
+Security Room
+This is a space where all information kept on all prisoners within the facility and key cards to other places are located in
+the facility. This space is also is key to outside escaping the prison. The key out of the area is locked in a drawer in one
+of the file cabinets. If you'd like you can approach east to "Exit" or return north to "Block D".
+#
+Exit
+You can finally escape the prison and see the city covered in flames and calamity. Realizing that the unidentified entities didn't
+only attack the prison facility but the city as well. Now you have to embark this world of chaos and uncertainty where every decision
+is critical in order to survive. The beginning was the prison, the journey is the world itself.
+#
